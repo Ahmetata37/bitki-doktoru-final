@@ -1,0 +1,16 @@
+sanal ortamı aktifleştirme
+
+.\venv\Scripts\activate
+
+model eğitimi başlatma
+
+python egitim.py
+
+arayuz websitesini başlatma.
+
+streamlit run arayuz.py
+
+streamlit
+tensorflow-cpu
+numpy
+pillow
